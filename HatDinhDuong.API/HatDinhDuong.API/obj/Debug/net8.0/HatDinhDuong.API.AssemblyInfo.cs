@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HatDinhDuong.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3037e11e6b63079b48eab784cb20aea6c2907a2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1aaeed8ecf485d5d93d33806fbf753c8a8fd513")]
 [assembly: System.Reflection.AssemblyProductAttribute("HatDinhDuong.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HatDinhDuong.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

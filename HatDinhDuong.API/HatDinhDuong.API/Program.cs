@@ -18,6 +18,7 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 // ================= DI =================
 builder.Services.AddScoped<IConnect, Connect>();
 builder.Services.AddScoped<ICategoryServices, CategoryService>();
+builder.Services.AddScoped<IProductServices, ProductService>();
 // ================= Controllers =================
 builder.Services.AddControllers();
 
