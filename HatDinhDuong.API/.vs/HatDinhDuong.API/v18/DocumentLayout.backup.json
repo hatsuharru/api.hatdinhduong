@@ -3,64 +3,92 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\billdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\billdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\iproductservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\icategoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\icategoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\serviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\billdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\billdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\billdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\billdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\ibilldetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\ibilldetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\ibillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\ibillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\icateproservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\icateproservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\cateprocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\cateprocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\categoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\categoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\cateproservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\cateproservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\models\\catepro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\models\\catepro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\iconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\iconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\services\\connect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\services\\connect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\controllers\\connectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\controllers\\connectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|solutionrelative:hatdinhduong.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D005AA8F-4E9F-41E5-A473-A393A0B15064}|HatDinhDuong.API\\HatDinhDuong.API.csproj|c:\\users\\admin\\downloads\\hatdinhduong\\api.hatdinhduong\\hatdinhduong.api\\hatdinhduong.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -82,75 +110,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ProductServices.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\ProductServices.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ProductServices.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\ProductServices.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAgwEEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:33:49.985Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "products.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\products.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\products.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\products.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Models\\products.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA2wAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:53:50.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:51:57.699Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\ProductsController.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:51:24.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ProductServices.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ProductServices.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\ProductServices.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ProductServices.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Services\\ProductServices.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAkwCIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:50:08.386Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "products.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\products.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\products.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\products.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Models\\products.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAIwB0AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:48:59.491Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Program.cs",
               "RelativeDocumentMoniker": "HatDinhDuong.API\\Program.cs",
               "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Program.cs",
               "RelativeToolTip": "HatDinhDuong.API\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-19T14:39:09.089Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "categories.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\categories.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\categories.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\categories.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Models\\categories.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA3wAcAAAAjAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\appsettings.json",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\appsettings.json",
+              "RelativeToolTip": "HatDinhDuong.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T14:31:52.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "billdetails.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\billdetails.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\billdetails.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\billdetails.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Models\\billdetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:13:51.471Z",
+              "WhenOpened": "2025-12-27T08:40:59.4Z",
               "EditorCaption": ""
             },
             {
@@ -161,74 +203,192 @@
               "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\IProductServices.cs",
               "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IProductServices.cs",
               "RelativeToolTip": "HatDinhDuong.API\\Services\\IProductServices.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:49:58.271Z",
+              "WhenOpened": "2025-12-27T09:47:57.593Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "ICategoryServices.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ICategoryServices.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\ICategoryServices.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ICategoryServices.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Services\\ICategoryServices.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAkwA0AAAAAAAAAAAAAAA==",
+              "Title": "ServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ServiceResult.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\ServiceResult.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ServiceResult.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\ServiceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:22:09.347Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAwAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T14:33:57.525Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:26:04.77Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CategoryServices.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\CategoryServices.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\CategoryServices.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\CategoryServices.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Services\\CategoryServices.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowC4AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T14:22:20.766Z",
+              "WhenOpened": "2025-12-27T09:49:19.34Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
+              "Title": "BillDetailService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\BillDetailService.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\BillDetailService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\BillDetailService.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\BillDetailService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAewCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:27:16.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "bills.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\bills.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\bills.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\bills.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Models\\bills.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAArwDwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:36:54.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BillService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\BillService.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\BillService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\BillService.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\BillService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAEwI4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:25:32.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BillsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\BillsController.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\BillsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\BillsController.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\BillsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:27:22.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BillDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\BillDetailsController.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\BillDetailsController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\BillDetailsController.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\BillDetailsController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAvwBYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:27:30.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:14:49.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IBillDetailService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IBillDetailService.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\IBillDetailService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IBillDetailService.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\IBillDetailService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:27:13.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBillService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IBillService.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\IBillService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IBillService.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\IBillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:25:27.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICateproServices.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ICateproServices.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\ICateproServices.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\ICateproServices.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\ICateproServices.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:03:02.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CateproController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CateproController.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\CateproController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CateproController.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\CateproController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:04:26.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "catepro.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\catepro.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Models\\catepro.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Models\\catepro.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Models\\catepro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:59:03.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CateproServices.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\CateproServices.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\CateproServices.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\CateproServices.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Services\\CateproServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:03:17.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:06:54.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\HomeController.cs",
@@ -236,62 +396,11 @@
               "RelativeToolTip": "HatDinhDuong.API\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T14:46:44.639Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-19T14:46:44.639Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Connect.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\Connect.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\Connect.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\Connect.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Services\\Connect.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T14:37:57.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "IConnect.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IConnect.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Services\\IConnect.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Services\\IConnect.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Services\\IConnect.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T14:37:04.747Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ConnectController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ConnectController.cs",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\Controllers\\ConnectController.cs",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Controllers\\ConnectController.cs",
-              "RelativeToolTip": "HatDinhDuong.API\\Controllers\\ConnectController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-19T14:42:54.008Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\appsettings.json",
-              "RelativeDocumentMoniker": "HatDinhDuong.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\appsettings.json",
-              "RelativeToolTip": "HatDinhDuong.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-19T14:31:52.343Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 22,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\appsettings.Development.json",
               "RelativeDocumentMoniker": "HatDinhDuong.API\\appsettings.Development.json",
@@ -303,7 +412,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 23,
               "Title": "HatDinhDuong.API.csproj",
               "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\HatDinhDuong.API.csproj",
               "RelativeDocumentMoniker": "HatDinhDuong.API\\HatDinhDuong.API.csproj",
@@ -315,7 +424,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 24,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\HatDinhDuong\\api.hatdinhduong\\HatDinhDuong.API\\HatDinhDuong.API\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "HatDinhDuong.API\\Views\\Home\\Index.cshtml",

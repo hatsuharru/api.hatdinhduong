@@ -1,12 +1,15 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace HatDinhDuong.API.Models
 {
     public class products
     {
         [Key]
-        public int id { get; set; }
+        [Column("id")]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int? id { get; set; }
 
         [Required]
         [MaxLength(200)]
@@ -28,5 +31,7 @@ namespace HatDinhDuong.API.Models
         public DateTime? updated_at { get; set; }
         public string? updated_by { get; set; }
         public int? account_id { get; set; }
+        public products? Product { get; set; }
+
     }
 }           

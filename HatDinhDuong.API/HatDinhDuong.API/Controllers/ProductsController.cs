@@ -13,13 +13,23 @@ namespace HatDinhDuong.API.Controllers
         public ProductsController(IProductServices service) => _service = service;
 
         [HttpGet]
-        public async Task<IActionResult> GetAll() => Ok(await _service.GetAllAsync());
+        public async Task<IActionResult> GetAll()
+        {
+            var result = await _service.GetAllAsync();
+            if (!result.Success)
+                return StatusCode(500, result.Message);
+
+            return Ok(result.Data);
+        }
 
         [HttpGet("{id:int}")]
         public async Task<IActionResult> GetById(int id)
         {
-            var item = await _service.GetByIdAsync(id);
-            return item is null ? NotFound() : Ok(item);
+            var result = await _service.GetByIdAsync(id);
+            if (!result.Success)
+                return NotFound(result.Message);
+
+            return Ok(result.Data);
         }
 
         [HttpPost]
@@ -27,24 +37,33 @@ namespace HatDinhDuong.API.Controllers
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
-            var created = await _service.CreateAsync(model);
-            return CreatedAtAction(nameof(GetById), new { id = created.id }, created);
-        }
+            var result = await _service.CreateAsync(model);
+            if (!result.Success)
+                return StatusCode(500, result.Message);
 
+            return CreatedAtAction(nameof(GetById), new { id = result.Data!.id }, result.Data);
+        }
+        [HttpPost]                      
         [HttpPut("{id:int}")]
         public async Task<IActionResult> Update(int id, [FromBody] products model)
         {
             if (!ModelState.IsValid) return BadRequest(ModelState);
 
-            var updated = await _service.UpdateAsync(id, model);
-            return updated ? NoContent() : NotFound();
+            var result = await _service.UpdateAsync(id, model);
+            if (!result.Success)
+                return NotFound(result.Message);
+
+            return NoContent();
         }
 
         [HttpDelete("{id:int}")]
         public async Task<IActionResult> SoftDelete(int id)
         {
-            var deleted = await _service.SoftDeleteAsync(id, User?.Identity?.Name);
-            return deleted ? NoContent() : NotFound();
+            var result = await _service.SoftDeleteAsync(id, User?.Identity?.Name);
+            if (!result.Success)
+                return NotFound(result.Message);
+
+            return NoContent();
         }
     }
 }
