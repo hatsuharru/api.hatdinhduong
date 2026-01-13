@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\HatDinhDuong.API.props" />
-</Project>
